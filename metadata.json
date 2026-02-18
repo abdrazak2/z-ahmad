@@ -1,0 +1,8 @@
+{
+  "name": "Copy of مبدع الأكوان - عبد الرزاق الراجي",
+  "description": "منصة متكاملة لإنشاء الصور والفيديوهات والتطبيقات باستخدام Gemini & Veo.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
